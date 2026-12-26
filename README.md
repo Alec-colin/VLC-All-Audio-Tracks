@@ -15,7 +15,7 @@
 
 ## Install
 
-1. Close VLC and extract the [plugin ZIP](https://github.com/Aleccolin/VLC-All-Audio-Tracks/releases/tag/Release).
+1. Close VLC and extract the [plugin ZIP](https://github.com/Alec-colin/VLC-All-Audio-Tracks/releases/tag/Release).
 2. In File Explorer, open `%APPDATA%\vlc\lua\extensions\`. Create the missing folders if needed.
 3. Copy **`all-audio-toggle.lua`** into that folder and restart VLC.
 
