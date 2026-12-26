@@ -1,0 +1,18 @@
+VLC All Audio Tracks for Windows
+
+1. Close VLC completely and extract this ZIP.
+2. In File Explorer, open %APPDATA%\vlc and create the lua\extensions
+   subfolders if they do not already exist.
+3. Copy all-audio-toggle.lua into %APPDATA%\vlc\lua\extensions\
+4. Start VLC 3 and open a local file with multiple audio tracks.
+5. Choose View > Toggle simultaneous audio playback. Start at low volume.
+
+VLC briefly reopens the file. Leave the original playlist entry in place.
+The checkmark stays on while paused. Choose the command again to return
+to normal playback. Subtitles are disabled while all tracks play.
+
+To uninstall, close VLC and delete just the copy of all-audio-toggle.lua
+from your extensions folder.
+
+The Lua file is the complete source of the extension. See LICENSE for the
+GNU General Public License. You may use version 3 or any later version.
